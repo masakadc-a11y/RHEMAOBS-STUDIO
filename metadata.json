@@ -1,0 +1,11 @@
+{
+  "name": " RhemaOBS Studio",
+  "description": "Unified OBS broadcast studio controller and Rhema AI Bible workstation for live scripture detection, exegesis, scene switching, and lower-third projection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
